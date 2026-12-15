@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://avengershd.github.io/Download-Avengers-Doomsday-2026-Hindi-Dubbed-480p-720p-1080p/sitemap.xml
